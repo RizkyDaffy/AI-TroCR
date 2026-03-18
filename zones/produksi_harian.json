@@ -1,0 +1,531 @@
+{
+  "form_id": "kontrol_proses_produksi_harian",
+  "version": "1.0",
+  "description": "KONTROL PROSES PRODUKSI HARIAN - Shift form with production metrics",
+  "ignore_zones": [
+    {
+      "name": "top_keyboard_area",
+      "region": [
+        0.00,
+        0.00,
+        1.00,
+        0.10
+      ]
+    },
+    {
+      "name": "header_title_bar",
+      "region": [
+        0.00,
+        0.10,
+        0.55,
+        0.18
+      ]
+    },
+    {
+      "name": "shift_label_area",
+      "region": [
+        0.36,
+        0.18,
+        0.58,
+        0.24
+      ]
+    },
+    {
+      "name": "ramadhan_box",
+      "region": [
+        0.72,
+        0.10,
+        0.88,
+        0.22
+      ]
+    },
+    {
+      "name": "supervisor_section",
+      "region": [
+        0.00,
+        0.18,
+        0.36,
+        0.26
+      ]
+    },
+    {
+      "name": "column_headers",
+      "region": [
+        0.00,
+        0.26,
+        1.00,
+        0.32
+      ]
+    },
+    {
+      "name": "ok_epf_gsph_block",
+      "region": [
+        0.42,
+        0.64,
+        0.70,
+        0.82
+      ]
+    },
+    {
+      "name": "gantt_chart_area",
+      "region": [
+        0.60,
+        0.32,
+        0.90,
+        0.65
+      ]
+    },
+    {
+      "name": "right_legend",
+      "region": [
+        0.88,
+        0.75,
+        1.00,
+        1.00
+      ]
+    },
+    {
+      "name": "footer_signatures",
+      "region": [
+        0.00,
+        0.92,
+        1.00,
+        1.00
+      ]
+    }
+  ],
+  "metadata_zones": {
+    "shift": {
+      "region": [
+        0.44,
+        0.19,
+        0.57,
+        0.25
+      ],
+      "type": "text"
+    },
+    "page_no": {
+      "region": [
+        0.73,
+        0.10,
+        0.84,
+        0.15
+      ],
+      "type": "text"
+    },
+    "operator_1": {
+      "region": [
+        0.82,
+        0.18,
+        0.94,
+        0.26
+      ],
+      "type": "text"
+    },
+    "operator_2": {
+      "region": [
+        0.88,
+        0.10,
+        1.00,
+        0.18
+      ],
+      "type": "text"
+    }
+  },
+  "rows": [
+    {
+      "row_id": 1,
+      "label": "D26A - FR BOARD DOOR TRIM RNLH",
+      "model_code": "D26A",
+      "y_range": [
+        0.32,
+        0.43
+      ],
+      "sub_rows": {
+        "plan": {
+          "y_offset_pct": 0.30
+        },
+        "act": {
+          "y_offset_pct": 0.65
+        }
+      },
+      "fields": {
+        "model": {
+          "x_range": [
+            0.040,
+            0.075
+          ],
+          "type": "text",
+          "required": true
+        },
+        "sebango": {
+          "x_range": [
+            0.075,
+            0.175
+          ],
+          "type": "text",
+          "required": true
+        },
+        "lot_size": {
+          "x_range": [
+            0.175,
+            0.215
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "plan_pcs": {
+          "x_range": [
+            0.215,
+            0.265
+          ],
+          "type": "integer",
+          "required": false,
+          "sub_row": "plan"
+        },
+        "act_pcs": {
+          "x_range": [
+            0.215,
+            0.265
+          ],
+          "type": "integer",
+          "required": false,
+          "sub_row": "act"
+        },
+        "act_total": {
+          "x_range": [
+            0.265,
+            0.315
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ok": {
+          "x_range": [
+            0.315,
+            0.365
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ct": {
+          "x_range": [
+            0.365,
+            0.405
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "plan_dangai": {
+          "x_range": [
+            0.405,
+            0.445
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_dangai": {
+          "x_range": [
+            0.445,
+            0.485
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_weight": {
+          "x_range": [
+            0.485,
+            0.535
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "loss_time": {
+          "x_range": [
+            0.535,
+            0.565
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_awal": {
+          "x_range": [
+            0.565,
+            0.595
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_proses": {
+          "x_range": [
+            0.595,
+            0.625
+          ],
+          "type": "integer",
+          "required": false
+        }
+      }
+    },
+    {
+      "row_id": 2,
+      "label": "2628 / U0S844 - PP2 DXXON PRIMA MB-PP01 DJ2KG",
+      "model_code": "2628",
+      "y_range": [
+        0.43,
+        0.53
+      ],
+      "fields": {
+        "model": {
+          "x_range": [
+            0.040,
+            0.075
+          ],
+          "type": "text",
+          "required": true
+        },
+        "sebango": {
+          "x_range": [
+            0.075,
+            0.175
+          ],
+          "type": "text",
+          "required": true
+        },
+        "lot_size": {
+          "x_range": [
+            0.175,
+            0.215
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_total": {
+          "x_range": [
+            0.265,
+            0.315
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ok": {
+          "x_range": [
+            0.315,
+            0.365
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ct": {
+          "x_range": [
+            0.365,
+            0.405
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "plan_dangai": {
+          "x_range": [
+            0.405,
+            0.445
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_dangai": {
+          "x_range": [
+            0.445,
+            0.485
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_weight": {
+          "x_range": [
+            0.485,
+            0.535
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "loss_time": {
+          "x_range": [
+            0.535,
+            0.565
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_awal": {
+          "x_range": [
+            0.565,
+            0.595
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_proses": {
+          "x_range": [
+            0.595,
+            0.625
+          ],
+          "type": "integer",
+          "required": false
+        }
+      }
+    },
+    {
+      "row_id": 3,
+      "label": "668A / 2992/3-201B - BOARD FR DOOR TRIM RNLH",
+      "model_code": "668A",
+      "y_range": [
+        0.53,
+        0.64
+      ],
+      "fields": {
+        "model": {
+          "x_range": [
+            0.040,
+            0.075
+          ],
+          "type": "text",
+          "required": true
+        },
+        "sebango": {
+          "x_range": [
+            0.075,
+            0.175
+          ],
+          "type": "text",
+          "required": true
+        },
+        "lot_size": {
+          "x_range": [
+            0.175,
+            0.215
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_total": {
+          "x_range": [
+            0.265,
+            0.315
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ok": {
+          "x_range": [
+            0.315,
+            0.365
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "act_ct": {
+          "x_range": [
+            0.365,
+            0.405
+          ],
+          "type": "integer",
+          "required": true
+        },
+        "plan_dangai": {
+          "x_range": [
+            0.405,
+            0.445
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_dangai": {
+          "x_range": [
+            0.445,
+            0.485
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "act_weight": {
+          "x_range": [
+            0.485,
+            0.535
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "loss_time": {
+          "x_range": [
+            0.535,
+            0.565
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_awal": {
+          "x_range": [
+            0.565,
+            0.595
+          ],
+          "type": "integer",
+          "required": false
+        },
+        "ng_proses": {
+          "x_range": [
+            0.595,
+            0.625
+          ],
+          "type": "integer",
+          "required": false
+        }
+      }
+    }
+  ],
+  "summary_zones": {
+    "ok_rasio": {
+      "region": [
+        0.47,
+        0.645,
+        0.60,
+        0.675
+      ],
+      "type": "float"
+    },
+    "epf": {
+      "region": [
+        0.47,
+        0.675,
+        0.60,
+        0.705
+      ],
+      "type": "float"
+    },
+    "gsph": {
+      "region": [
+        0.47,
+        0.705,
+        0.60,
+        0.735
+      ],
+      "type": "float"
+    },
+    "total_plan": {
+      "region": [
+        0.215,
+        0.84,
+        0.265,
+        0.90
+      ],
+      "type": "integer"
+    },
+    "total_act": {
+      "region": [
+        0.215,
+        0.84,
+        0.265,
+        0.90
+      ],
+      "type": "integer"
+    }
+  }
+}
